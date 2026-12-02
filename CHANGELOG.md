@@ -14,6 +14,20 @@ and this project adheres to [Conventional Commits](https://www.conventionalcommi
 ### Changed
 
 - Migrated from legacy monolithic release to ODK-based build pipeline.
+## [2026-12-02] - 2026-12-02
+
+### Added
+
+- add new PBPKO terms and label object properties
+
+### Changed
+
+- update citation and release docs for v2026-07-15
+
+### Ontology diff
+
+See [release-diff.md](src/ontology/reports/release-diff.md) for the ROBOT diff against the previous release.
+
 ## [2026-07-15] - 2026-07-15
 
 ### Changed
@@ -68,6 +82,8 @@ begin with the first ODK automated release.
 
 [2026-07-13]: https://github.com/InSilicoVida-Research-Lab/pbpko/releases/tag/v2026-07-13
 
-[Unreleased]: https://github.com/InSilicoVida-Research-Lab/pbpko/compare/v2026-07-15...HEAD
 [2026-07-15]: https://github.com/InSilicoVida-Research-Lab/pbpko/releases/tag/v2026-07-15
+
+[Unreleased]: https://github.com/InSilicoVida-Research-Lab/pbpko/compare/v2026-12-02...HEAD
+[2026-12-02]: https://github.com/InSilicoVida-Research-Lab/pbpko/releases/tag/v2026-12-02
 [1.4.0]: https://github.com/InSilicoVida-Research-Lab/pbpko/releases/tag/v1.4.0
