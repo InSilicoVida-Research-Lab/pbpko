@@ -769,6 +769,9 @@ Declaration(Class(pbpko:PBPKO_01506))
 Declaration(Class(pbpko:PBPKO_01507))
 Declaration(Class(pbpko:PBPKO_01508))
 Declaration(Class(pbpko:PBPKO_01509))
+Declaration(Class(pbpko:PBPKO_01510))
+Declaration(Class(pbpko:PBPKO_01511))
+Declaration(Class(pbpko:PBPKO_01512))
 Declaration(Class(pbpko:PBPKO_02001))
 Declaration(Class(pbpko:PBPKO_02002))
 Declaration(Class(pbpko:PBPKO_02003))
@@ -783,6 +786,9 @@ Declaration(Class(pbpko:PBPKO_02011))
 Declaration(Class(pbpko:PBPKO_02012))
 Declaration(Class(pbpko:PBPKO_02013))
 Declaration(Class(pbpko:PBPKO_02014))
+Declaration(Class(pbpko:PBPKO_02015))
+Declaration(Class(pbpko:PBPKO_02016))
+Declaration(Class(pbpko:PBPKO_02017))
 Declaration(Class(pbpko:PBPKO_03001))
 Declaration(Class(pbpko:PBPKO_03002))
 Declaration(Class(pbpko:PBPKO_03003))
@@ -898,6 +904,17 @@ Declaration(Class(pbpko:PBPKO_03116))
 Declaration(Class(pbpko:PBPKO_03117))
 Declaration(Class(pbpko:PBPKO_03118))
 Declaration(Class(pbpko:PBPKO_03119))
+Declaration(Class(pbpko:PBPKO_03120))
+Declaration(Class(pbpko:PBPKO_03121))
+Declaration(Class(pbpko:PBPKO_03122))
+Declaration(Class(pbpko:PBPKO_03123))
+Declaration(Class(pbpko:PBPKO_03124))
+Declaration(Class(pbpko:PBPKO_03125))
+Declaration(Class(pbpko:PBPKO_03126))
+Declaration(Class(pbpko:PBPKO_03127))
+Declaration(Class(pbpko:PBPKO_03128))
+Declaration(Class(pbpko:PBPKO_03129))
+Declaration(Class(pbpko:PBPKO_03130))
 Declaration(Class(pbpko:PBPKO_04001))
 Declaration(Class(pbpko:PBPKO_04002))
 Declaration(Class(pbpko:PBPKO_04003))
@@ -1035,6 +1052,17 @@ Declaration(Class(pbpko:PBPKO_04134))
 Declaration(Class(pbpko:PBPKO_04135))
 Declaration(Class(pbpko:PBPKO_04136))
 Declaration(Class(pbpko:PBPKO_04137))
+Declaration(Class(pbpko:PBPKO_04138))
+Declaration(Class(pbpko:PBPKO_04139))
+Declaration(Class(pbpko:PBPKO_04140))
+Declaration(Class(pbpko:PBPKO_04141))
+Declaration(Class(pbpko:PBPKO_04142))
+Declaration(Class(pbpko:PBPKO_04143))
+Declaration(Class(pbpko:PBPKO_04144))
+Declaration(Class(pbpko:PBPKO_04145))
+Declaration(Class(pbpko:PBPKO_04146))
+Declaration(Class(pbpko:PBPKO_04147))
+Declaration(Class(pbpko:PBPKO_04148))
 Declaration(Class(pbpko:PBPKO_05001))
 Declaration(Class(pbpko:PBPKO_05002))
 Declaration(Class(pbpko:PBPKO_05003))
@@ -1114,6 +1142,7 @@ Declaration(Class(pbpko:PBPKO_06074))
 Declaration(Class(pbpko:PBPKO_06075))
 Declaration(Class(pbpko:PBPKO_06076))
 Declaration(Class(pbpko:PBPKO_06077))
+Declaration(Class(pbpko:PBPKO_06078))
 Declaration(Class(pbpko:PBPKO_07001))
 Declaration(Class(pbpko:PBPKO_07002))
 Declaration(Class(pbpko:PBPKO_07003))
@@ -1122,10 +1151,8 @@ Declaration(Class(pbpko:PBPKO_07005))
 Declaration(Class(pbpko:PBPKO_08001))
 Declaration(Class(pbpko:PBPKO_08002))
 Declaration(Class(pbpko:PBPKO_08003))
-Declaration(Class(pbpko:PBPKO_08004))
 Declaration(Class(pbpko:PBPKO_08005))
 Declaration(Class(pbpko:PBPKO_08006))
-Declaration(Class(pbpko:PBPKO_08007))
 Declaration(Class(pbpko:PBPKO_08008))
 Declaration(Class(pbpko:PBPKO_08009))
 Declaration(Class(pbpko:PBPKO_08010))
@@ -4867,6 +4894,9 @@ SubClassOf(pbpko:PBPKO_00012 pbpko:PBPKO_00636)
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00013 "A blood flow rate parameter representing the volume of blood pumped by the heart compartment per unit of time.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00013 "0000-0001-8345-1349")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00013 "0000-0002-9795-5967")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_00013 "QC")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_00013 "cardiac blood output")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_00013 "cardiac output")
 AnnotationAssertion(oboInOwl:hasSynonymType pbpko:PBPKO_00013 "CO")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_00013 "cardiac output rate")
 SubClassOf(pbpko:PBPKO_00013 pbpko:PBPKO_00012)
@@ -8781,11 +8811,12 @@ SubClassOf(pbpko:PBPKO_00333 pbpko:PBPKO_00332)
 
 # Class: pbpko:PBPKO_00334 (infant lifestage)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00334 "A lifestage parameter representing a very young child, typically under one year of age.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00334 "A lifestage parameter representing a very young child, typically from one month to under one year of age.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00334 "0000-0001-8345-1349")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00334 "0000-0002-9795-5967")
 AnnotationAssertion(oboInOwl:hasSynonymType pbpko:PBPKO_00334 "Inf")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_00334 "infant lifestage")
+AnnotationAssertion(skos:closeMatch pbpko:PBPKO_00334 "http://purl.obolibrary.org/obo/UBERON_0034920")
 SubClassOf(pbpko:PBPKO_00334 pbpko:PBPKO_00332)
 
 # Class: pbpko:PBPKO_00335 (toddler lifestage)
@@ -8804,6 +8835,7 @@ AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00336 "0000-0001-8345-1349")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00336 "0000-0002-9795-5967")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_00336 "child lifestage")
 AnnotationAssertion(skos:closeMatch pbpko:PBPKO_00336 "http://purl.obolibrary.org/obo/ExO_0000119")
+AnnotationAssertion(skos:closeMatch pbpko:PBPKO_00336 "http://purl.obolibrary.org/obo/UBERON_0034919")
 SubClassOf(pbpko:PBPKO_00336 pbpko:PBPKO_00332)
 
 # Class: pbpko:PBPKO_00337 (teenager lifestage)
@@ -8828,7 +8860,7 @@ AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00339 "A lifestage parameter r
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00339 "0000-0001-8345-1349")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00339 "0000-0002-9795-5967")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_00339 "adult lifestage")
-AnnotationAssertion(skos:closeMatch pbpko:PBPKO_00339 "http://purl.obolibrary.org/obo/UBERON_0007023")
+AnnotationAssertion(skos:closeMatch pbpko:PBPKO_00339 "http://purl.obolibrary.org/obo/UBERON_0000113")
 SubClassOf(pbpko:PBPKO_00339 pbpko:PBPKO_00332)
 
 # Class: pbpko:PBPKO_00340 (middle age lifestage)
@@ -9814,7 +9846,7 @@ SubClassOf(pbpko:PBPKO_00387 pbpko:PBPKO_00006)
 
 # Class: pbpko:PBPKO_00388 (gestational week)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00388 "A physiological parameter representing the specific week of gestation.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00388 "A physiological parameter representing the completed week of gestation, used as an index for gestation-dependent parameters.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00388 "0000-0001-8345-1349")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00388 "0000-0002-9795-5967")
 AnnotationAssertion(oboInOwl:hasSynonymType pbpko:PBPKO_00388 "gw")
@@ -12282,6 +12314,7 @@ AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_00549 "The total concentration
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00549 "0000-0001-8345-1349")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_00549 "0000-0002-9795-5967")
 AnnotationAssertion(oboInOwl:hasSynonymType pbpko:PBPKO_00549 "cplasma, cplasma_total")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_00549 "total concentration in plasma")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_00549 "concentration in plasma")
 SubClassOf(pbpko:PBPKO_00549 pbpko:PBPKO_00616)
 
@@ -13026,11 +13059,15 @@ AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_01504 "0000-0002-0280-0111")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_01504 "bcrp")
 SubClassOf(pbpko:PBPKO_01504 pbpko:PBPKO_00217)
 
-# Class: pbpko:PBPKO_01505 (nctp)
+# Class: pbpko:PBPKO_01505 (ntcp)
 
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_01505 "A transporter representing the sodium-taurocholate cotransporting polypeptide, an uptake transporter of bile acids on the basolateral membrane of hepatocytes.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_01505 "0000-0001-8893-1587")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_01505 "0000-0002-0280-0111")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_01505 "nctp")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01505 "NTCP")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01505 "SLC10A1")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01505 "nctp")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_01505 "ntcp")
 SubClassOf(pbpko:PBPKO_01505 pbpko:PBPKO_00217)
 
 # Class: pbpko:PBPKO_01506 (oct1)
@@ -13060,6 +13097,30 @@ AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_01509 "0000-0001-8893-1587")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_01509 "0000-0002-0280-0111")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_01509 "oat4")
 SubClassOf(pbpko:PBPKO_01509 pbpko:PBPKO_00217)
+
+# Class: pbpko:PBPKO_01510 (oatp1b1)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_01510 "An oatp representing organic anion transporting polypeptide 1B1, an uptake transporter on the basolateral membrane of hepatocytes.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01510 "OATP1B1")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01510 "SLCO1B1")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_01510 "oatp1b1")
+SubClassOf(pbpko:PBPKO_01510 pbpko:PBPKO_00218)
+
+# Class: pbpko:PBPKO_01511 (oatp2b1)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_01511 "An oatp representing organic anion transporting polypeptide 2B1, an uptake transporter expressed in the liver, intestine and other tissues.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01511 "OATP2B1")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01511 "SLCO2B1")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_01511 "oatp2b1")
+SubClassOf(pbpko:PBPKO_01511 pbpko:PBPKO_00218)
+
+# Class: pbpko:PBPKO_01512 (bsep)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_01512 "A transporter representing the bile salt export pump, an efflux transporter on the canalicular membrane of hepatocytes.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01512 "ABCB11")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_01512 "BSEP")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_01512 "bsep")
+SubClassOf(pbpko:PBPKO_01512 pbpko:PBPKO_00217)
 
 # Class: pbpko:PBPKO_02001 (bile compartment)
 
@@ -13108,37 +13169,39 @@ SubClassOf(pbpko:PBPKO_02006 pbpko:PBPKO_00557)
 
 # Class: pbpko:PBPKO_02007 (menstrual plasma compartment)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02007 "A compartment representing menstrual plasma")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02007 "A plasma compartment representing the plasma lost through menstruation.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_02007 "0009-0001-7071-8646")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_02007 "menstrual plasma compartment")
-SubClassOf(pbpko:PBPKO_02007 pbpko:PBPKO_00446)
+SubClassOf(pbpko:PBPKO_02007 pbpko:PBPKO_00488)
 
 # Class: pbpko:PBPKO_02008 (kidney rest lumen compartment)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02008 "A compartment representing rest of the lumen of kidney.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02008 "A kidney compartment representing the kidney lumen other than the proximal tubule lumen.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_02008 "0009-0001-7071-8646")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_02008 "kidney rest of kidney lumen compartment")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_02008 "kidney rest lumen compartment")
 SubClassOf(pbpko:PBPKO_02008 pbpko:PBPKO_00557)
 
 # Class: pbpko:PBPKO_02009 (kidney proximal tubule tissue compartment)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02009 "A compartment representing rest of the tissue of kidney.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02009 "A kidney compartment representing the tissue of the kidney proximal tubule.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_02009 "0009-0001-7071-8646")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_02009 "kidney proximal tubule tissue compartment")
 SubClassOf(pbpko:PBPKO_02009 pbpko:PBPKO_00557)
 
 # Class: pbpko:PBPKO_02010 (liver extracellular compartment)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02010 "A compartment representing vascular and interstitial space of the liver.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02010 "A liver compartment representing the extracellular (vascular and interstitial) space of the liver.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_02010 "0009-0001-7071-8646")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_02010 "liver extracellular compartment")
 SubClassOf(pbpko:PBPKO_02010 pbpko:PBPKO_00558)
 
-# Class: pbpko:PBPKO_02011 (liver intracellular space compartment)
+# Class: pbpko:PBPKO_02011 (liver intracellular compartment)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02011 "A compartment representing intracellular space of the liver.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02011 "A liver compartment representing the intracellular space of the liver.")
 AnnotationAssertion(pbpko:IAO_0000117 pbpko:PBPKO_02011 "0009-0001-7071-8646")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_02011 "liver intracellular space compartment")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_02011 "liver intracellular space compartment")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_02011 "liver intracellular compartment")
 SubClassOf(pbpko:PBPKO_02011 pbpko:PBPKO_00558)
 
 # Class: pbpko:PBPKO_02012 (gastro intestinal tract compartment)
@@ -13160,6 +13223,25 @@ SubClassOf(pbpko:PBPKO_02013 pbpko:PBPKO_00446)
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02014 "A compartment that represents the pool of a chemical bound to metallothionein.")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_02014 "metallothionein compartment")
 SubClassOf(pbpko:PBPKO_02014 pbpko:PBPKO_00446)
+
+# Class: pbpko:PBPKO_02015 (kidney proximal tubule lumen compartment)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02015 "A kidney compartment representing the lumen of the kidney proximal tubule.")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_02015 "kidney proximal tubule lumen compartment")
+SubClassOf(pbpko:PBPKO_02015 pbpko:PBPKO_00557)
+
+# Class: pbpko:PBPKO_02016 (kidney rest tissue compartment)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02016 "A kidney compartment representing the kidney tissue other than the proximal tubule tissue.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_02016 "kidney rest of kidney tissue compartment")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_02016 "kidney rest tissue compartment")
+SubClassOf(pbpko:PBPKO_02016 pbpko:PBPKO_00557)
+
+# Class: pbpko:PBPKO_02017 (menstrual blood compartment)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_02017 "A blood compartment representing the blood lost through menstruation.")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_02017 "menstrual blood compartment")
+SubClassOf(pbpko:PBPKO_02017 pbpko:PBPKO_00464)
 
 # Class: pbpko:PBPKO_03001 (intrinsic gastric emptying rate)
 
@@ -13823,6 +13905,81 @@ AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03119 "rate of transfer")
 AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03119 "rate of transfer between compartments")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_03119 "transfer rate")
 SubClassOf(pbpko:PBPKO_03119 pbpko:PBPKO_00139)
+
+# Class: pbpko:PBPKO_03120 (transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03120 "A clearance rate representing the volume of biological fluid cleared of a compound per unit time by transporter-mediated transport across cell membranes.")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03120 "transporter clearance rate")
+SubClassOf(pbpko:PBPKO_03120 pbpko:PBPKO_00229)
+
+# Class: pbpko:PBPKO_03121 (hepatic transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03121 "A transporter clearance rate representing the total transporter-mediated clearance of a compound in the liver.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03121 "liver transporter clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03121 "hepatic transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03121 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00558)))
+
+# Class: pbpko:PBPKO_03122 (hepatic oatp1b1 transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03122 "A transporter clearance rate representing the clearance of a compound in the liver mediated by OATP1B1.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03122 "liver OATP1B1 transport clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03122 "hepatic oatp1b1 transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03122 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01510) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00558)))
+
+# Class: pbpko:PBPKO_03123 (hepatic oatp2b1 transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03123 "A transporter clearance rate representing the clearance of a compound in the liver mediated by OATP2B1.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03123 "liver OATP2B1 transport clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03123 "hepatic oatp2b1 transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03123 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01511) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00558)))
+
+# Class: pbpko:PBPKO_03124 (hepatic ntcp transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03124 "A transporter clearance rate representing the clearance of a compound in the liver mediated by NTCP.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03124 "liver NTCP transport clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03124 "hepatic ntcp transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03124 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01505) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00558)))
+
+# Class: pbpko:PBPKO_03125 (hepatic bsep transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03125 "A transporter clearance rate representing the excretion of a compound from the liver into bile mediated by BSEP.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03125 "liver BSEP excretion clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03125 "hepatic bsep transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03125 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01512) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00558)))
+
+# Class: pbpko:PBPKO_03126 (renal transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03126 "A transporter clearance rate representing the total transporter-mediated clearance of a compound in the kidney.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03126 "kidney transporter clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03126 "renal transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03126 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00557)))
+
+# Class: pbpko:PBPKO_03127 (renal oat1 transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03127 "A transporter clearance rate representing the clearance of a compound in the kidney mediated by OAT1.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03127 "kidney OAT1 transport clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03127 "renal oat1 transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03127 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01507) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00557)))
+
+# Class: pbpko:PBPKO_03128 (renal oat3 transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03128 "A transporter clearance rate representing the clearance of a compound in the kidney mediated by OAT3.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03128 "kidney OAT3 transport clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03128 "renal oat3 transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03128 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01508) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00557)))
+
+# Class: pbpko:PBPKO_03129 (renal oat4 transporter clearance rate)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03129 "A transporter clearance rate representing the clearance of a compound in the kidney mediated by OAT4.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_03129 "kidney OAT4 transport clearance")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03129 "renal oat4 transporter clearance rate")
+EquivalentClasses(pbpko:PBPKO_03129 ObjectIntersectionOf(pbpko:PBPKO_03120 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_01509) ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_00557)))
+
+# Class: pbpko:PBPKO_03130 (intestinal apparent permeability)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_03130 "An apparent permeability representing the apparent permeability of a compound across the intestinal wall.")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_03130 "intestinal apparent permeability")
+SubClassOf(pbpko:PBPKO_03130 pbpko:PBPKO_00612)
 
 # Class: pbpko:PBPKO_04001 (plasma flow rate)
 
@@ -14502,6 +14659,7 @@ SubClassOf(pbpko:PBPKO_04111 pbpko:PBPKO_00066)
 
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04112 "A lifestage that extends from birth to one month of age.")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04112 "neonate lifestage")
+AnnotationAssertion(skos:closeMatch pbpko:PBPKO_04112 "http://purl.obolibrary.org/obo/UBERON_0007221")
 SubClassOf(pbpko:PBPKO_04112 pbpko:PBPKO_00332)
 
 # Class: pbpko:PBPKO_04113 (fraction of bodyweight modelled)
@@ -14555,10 +14713,12 @@ SubClassOf(pbpko:PBPKO_04119 pbpko:PBPKO_00006)
 
 # Class: pbpko:PBPKO_04120 (allometrically scaled cardiac output rate)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04120 "A cardiac output rate that is expressed per unit body weight raised to the power 0.75.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04120 "A blood flow rate parameter representing the cardiac output normalised to body weight raised to the power 0.75, from which the cardiac output of an individual is calculated (QC = QCC × BW^0.75).")
 AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04120 "allometrically scaled cardiac output")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04120 "QCC")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04120 "cardiac output constant")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04120 "allometrically scaled cardiac output rate")
-SubClassOf(pbpko:PBPKO_04120 pbpko:PBPKO_00013)
+SubClassOf(pbpko:PBPKO_04120 pbpko:PBPKO_00012)
 
 # Class: pbpko:PBPKO_04121 (fraction of total body volume modelled)
 
@@ -14586,7 +14746,8 @@ SubClassOf(pbpko:PBPKO_04124 pbpko:PBPKO_00006)
 
 # Class: pbpko:PBPKO_04125 (reference age)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04125 "An age in PBPK model that serves as the basis for scaling nominal body weight to reference body weight.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04125 "An age representing the age at which the reference bodyweight is defined, used to scale nominal bodyweight to reference bodyweight.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04125 "Age_ref")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04125 "reference age")
 SubClassOf(pbpko:PBPKO_04125 pbpko:PBPKO_00521)
 
@@ -14599,7 +14760,10 @@ SubClassOf(pbpko:PBPKO_04126 pbpko:PBPKO_00006)
 
 # Class: pbpko:PBPKO_04127 (reference bodyweight)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04127 "A bodyweight that is the body weight of the modelled individual at the reference age.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04127 "A bodyweight representing the reference body weight at which a mass-specific physiological parameter is specified, used to scale that parameter to the body weight of the modelled individual.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04127 "BW_ref")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04127 "reference body weight for cardiac output")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04127 "reference body weight for oxygen consumption")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04127 "reference bodyweight")
 SubClassOf(pbpko:PBPKO_04127 pbpko:PBPKO_00008)
 
@@ -14610,10 +14774,12 @@ AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04128 "density of tissue/organ
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04128 "density of tissue")
 SubClassOf(pbpko:PBPKO_04128 pbpko:PBPKO_00006)
 
-# Class: pbpko:PBPKO_04129 (sex specific nominal bodyweight)
+# Class: pbpko:PBPKO_04129 (nominal bodyweight)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04129 "A bodyweight that is the nominal body weight assigned to the modelled individual for a given sex.")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_04129 "sex specific nominal bodyweight")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04129 "A bodyweight representing the typical body weight assumed for a population group (e.g. by sex or age), from which individual body weights are derived.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04129 "BWnominal")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04129 "sex specific nominal bodyweight")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04129 "nominal bodyweight")
 SubClassOf(pbpko:PBPKO_04129 pbpko:PBPKO_00008)
 
 # Class: pbpko:PBPKO_04130 (reference urinary creatinine concentration)
@@ -14625,7 +14791,9 @@ SubClassOf(pbpko:PBPKO_04130 pbpko:PBPKO_00006)
 
 # Class: pbpko:PBPKO_04131 (bodyweight multiplier)
 
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04131 "A physiological parameter that is the dimensionless factor applied to a reference body weight to obtain an individual body weight.")
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04131 "A physiological parameter representing the dimensionless ratio of the reference bodyweight to the nominal bodyweight, used to scale body weight to an individual.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04131 "Delta_BW")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04131 "reference-to-nominal bodyweight ratio")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04131 "bodyweight multiplier")
 SubClassOf(pbpko:PBPKO_04131 pbpko:PBPKO_00006)
 
@@ -14675,6 +14843,84 @@ AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04137 "menstrual fluid flow ra
 AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04137 "menstrual plasma clearance rate")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_04137 "menstrual plasma flow rate")
 SubClassOf(pbpko:PBPKO_04137 pbpko:PBPKO_00636)
+
+# Class: pbpko:PBPKO_04138 (bodyweight at birth)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04138 "A bodyweight representing the body weight of an individual at birth, used as the initial value for body weight growth in lifetime models.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04138 "BW_birth")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04138 "bodyweight at birth")
+EquivalentClasses(pbpko:PBPKO_04138 ObjectIntersectionOf(pbpko:PBPKO_00008 ObjectSomeValuesFrom(pbpko:IAO_0000136 pbpko:PBPKO_04112)))
+
+# Class: pbpko:PBPKO_04139 (volume fraction relative to compartment volume)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04139 "A physiological parameter representing the dimensionless fraction of the volume of a compartment that is occupied by one of its constituent parts.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04139 "intra-compartment volume fraction")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04139 "volume fraction relative to compartment volume")
+SubClassOf(pbpko:PBPKO_04139 pbpko:PBPKO_00006)
+
+# Class: pbpko:PBPKO_04140 (volume fraction of kidney proximal tubule in kidney)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04140 "A volume fraction relative to compartment volume representing the fraction of the kidney volume occupied by the kidney proximal tubule.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04140 "volume fraction of proximal tubule with respect to kidney volume")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04140 "volume fraction of kidney proximal tubule in kidney")
+SubClassOf(pbpko:PBPKO_04140 pbpko:PBPKO_04139)
+
+# Class: pbpko:PBPKO_04141 (volume fraction of kidney proximal tubule tissue in kidney proximal tubule)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04141 "A volume fraction relative to compartment volume representing the fraction of the kidney proximal tubule volume occupied by the kidney proximal tubule tissue.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04141 "volume fraction of proximal tubule tissue with respect to proximal tubule volume")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04141 "volume fraction of kidney proximal tubule tissue in kidney proximal tubule")
+SubClassOf(pbpko:PBPKO_04141 pbpko:PBPKO_04139)
+
+# Class: pbpko:PBPKO_04142 (volume fraction of kidney proximal tubule lumen in kidney proximal tubule)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04142 "A volume fraction relative to compartment volume representing the fraction of the kidney proximal tubule volume occupied by the kidney proximal tubule lumen.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04142 "volume fraction of proximal tubule lumen with respect to proximal tubule volume")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04142 "volume fraction of kidney proximal tubule lumen in kidney proximal tubule")
+SubClassOf(pbpko:PBPKO_04142 pbpko:PBPKO_04139)
+
+# Class: pbpko:PBPKO_04143 (volume fraction of kidney rest lumen in kidney rest)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04143 "A volume fraction relative to compartment volume representing the fraction of the rest of kidney volume occupied by the kidney rest lumen.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04143 "volume fraction of rest kidney lumen rest kidney volume")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04143 "volume fraction of kidney rest lumen in kidney rest")
+SubClassOf(pbpko:PBPKO_04143 pbpko:PBPKO_04139)
+
+# Class: pbpko:PBPKO_04144 (volume of kidney proximal tubule)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04144 "A volume parameter representing the total volume of the kidney proximal tubule compartment.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04144 "proximal tubule volume")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04144 "volume of kidney proximal tubule")
+SubClassOf(pbpko:PBPKO_04144 pbpko:PBPKO_00066)
+
+# Class: pbpko:PBPKO_04145 (volume fraction of intracellular space)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04145 "A volume fraction relative to compartment volume representing the fraction of the volume of a tissue compartment occupied by the intracellular space.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04145 "fractional volume of intracellular space")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04145 "volume fraction of intracellular space")
+SubClassOf(pbpko:PBPKO_04145 pbpko:PBPKO_04139)
+
+# Class: pbpko:PBPKO_04146 (volume fraction of extracellular space)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04146 "A volume fraction relative to compartment volume representing the fraction of the volume of a tissue compartment occupied by the extracellular space, comprising the vascular and interstitial spaces.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04146 "fractional volume of extracellular space")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04146 "volume fraction of extracellular space")
+SubClassOf(pbpko:PBPKO_04146 pbpko:PBPKO_04139)
+
+# Class: pbpko:PBPKO_04147 (hematocrit fraction)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04147 "A physiological parameter representing the dimensionless fraction of the whole blood volume occupied by red blood cells.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04147 "Fhct")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04147 "fraction hematocrit")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04147 "hematocrit fraction")
+SubClassOf(pbpko:PBPKO_04147 pbpko:PBPKO_00006)
+
+# Class: pbpko:PBPKO_04148 (volume of urine)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_04148 "A volume parameter representing the volume of urine in the urine compartment.")
+AnnotationAssertion(pbpko:IAO_0000118 pbpko:PBPKO_04148 "Vurine")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_04148 "volume of urine")
+SubClassOf(pbpko:PBPKO_04148 pbpko:PBPKO_00066)
 
 # Class: pbpko:PBPKO_05001 (molar volume)
 
@@ -15250,6 +15496,12 @@ AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_06077 "A concentration of comp
 AnnotationAssertion(rdfs:label pbpko:PBPKO_06077 "concentration in cord blood")
 SubClassOf(pbpko:PBPKO_06077 pbpko:PBPKO_00616)
 
+# Class: pbpko:PBPKO_06078 (amount in menstrual plasma)
+
+AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_06078 "An amount of compound in compartment representing the amount of compound in the menstrual plasma compartment.")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_06078 "amount in menstrual plasma")
+SubClassOf(pbpko:PBPKO_06078 pbpko:PBPKO_00615)
+
 # Class: pbpko:PBPKO_07001 (invitro pbpk)
 
 AnnotationAssertion(rdfs:label pbpko:PBPKO_07001 "invitro pbpk")
@@ -15301,12 +15553,6 @@ AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08003 "A cardiac output rate t
 AnnotationAssertion(rdfs:label pbpko:PBPKO_08003 "reference mass specific cardiac output")
 SubClassOf(pbpko:PBPKO_08003 pbpko:PBPKO_00013)
 
-# Class: pbpko:PBPKO_08004 (reference body weight for cardiac output)
-
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08004 "A bodyweight that is the body weight at which the reference mass-specific cardiac output is specified.")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_08004 "reference body weight for cardiac output")
-SubClassOf(pbpko:PBPKO_08004 pbpko:PBPKO_00008)
-
 # Class: pbpko:PBPKO_08005 (reference temperature for cardiac output)
 
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08005 "A parameter that is the absolute temperature at which the reference mass-specific cardiac output is specified.")
@@ -15319,12 +15565,6 @@ SubClassOf(pbpko:PBPKO_08005 pbpko:PBPKO_00649)
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08006 "A physiological parameter that is the oxygen consumption rate per unit body weight specified at a reference body weight and reference temperature.")
 AnnotationAssertion(rdfs:label pbpko:PBPKO_08006 "reference mass specific oxygen consumption rate")
 SubClassOf(pbpko:PBPKO_08006 pbpko:PBPKO_00006)
-
-# Class: pbpko:PBPKO_08007 (reference body weight for oxygen consumption)
-
-AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08007 "A bodyweight that is the body weight at which the reference mass-specific oxygen consumption rate is specified.")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_08007 "reference body weight for oxygen consumption")
-SubClassOf(pbpko:PBPKO_08007 pbpko:PBPKO_00008)
 
 # Class: pbpko:PBPKO_08008 (reference temperature for oxygen consumption)
 
@@ -15382,16 +15622,16 @@ AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08016 "A physiological paramet
 AnnotationAssertion(rdfs:label pbpko:PBPKO_08016 "shape coefficient")
 SubClassOf(pbpko:PBPKO_08016 pbpko:PBPKO_00006)
 
-# Class: pbpko:PBPKO_08017 (body weight length coefficient)
+# Class: pbpko:PBPKO_08017 (bodyweight length coefficient)
 
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08017 "A physiological parameter that is the coefficient a in the body weight-length relationship used to calculate body weight from length.")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_08017 "body weight length coefficient")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_08017 "bodyweight length coefficient")
 SubClassOf(pbpko:PBPKO_08017 pbpko:PBPKO_00006)
 
-# Class: pbpko:PBPKO_08018 (body weight length exponent)
+# Class: pbpko:PBPKO_08018 (bodyweight length exponent)
 
 AnnotationAssertion(pbpko:IAO_0000115 pbpko:PBPKO_08018 "A physiological parameter that is the dimensionless exponent b in the body weight-length relationship used to calculate body weight from length.")
-AnnotationAssertion(rdfs:label pbpko:PBPKO_08018 "body weight length exponent")
+AnnotationAssertion(rdfs:label pbpko:PBPKO_08018 "bodyweight length exponent")
 SubClassOf(pbpko:PBPKO_08018 pbpko:PBPKO_00006)
 
 # Class: pbpko:PBPKO_08019 (arrhenius temperature)
